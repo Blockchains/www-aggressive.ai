@@ -1,0 +1,710 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Aggressive.ai Journal</title>
+<link>https://aggressive.ai/journal</link>
+<atom:link href="https://aggressive.ai/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Field briefings on the public attack surface. No exploit payloads.</description>
+<language>en-gb</language>
+<lastBuildDate>01 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>Read the estate before you read any score</title>
+<link>https://aggressive.ai/journal/read-the-estate-first</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/read-the-estate-first</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why a public-surface report should start from the estate — names, mail and certificates — and why a single score hides the one fix that matters this week.</description>
+</item>
+<item>
+<title>Two resolvers, two answers</title>
+<link>https://aggressive.ai/journal/two-resolvers-two-answers</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/two-resolvers-two-answers</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why two DNS resolvers disagree during a surface check, how to union MX and TXT answers, and when a single empty reply is partial rather than clean.</description>
+</item>
+<item>
+<title>Two SPF records are not a stricter policy</title>
+<link>https://aggressive.ai/journal/more-than-one-spf-record</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/more-than-one-spf-record</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why more than one SPF TXT record is a permerror, how that differs from one record with many mechanisms, and what to merge before you touch DMARC.</description>
+</item>
+<item>
+<title>A domain that should not receive mail needs a null MX</title>
+<link>https://aggressive.ai/journal/the-null-mx</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/the-null-mx</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What a null MX is, when a parked or non-sending domain should publish one, and why 'no MX' is not the same statement as 'do not deliver'.</description>
+</item>
+<item>
+<title>Forwarded mail breaks SPF, and ARC does not magically repair it</title>
+<link>https://aggressive.ai/journal/when-mail-is-forwarded</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/when-mail-is-forwarded</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why SPF fails when a list or a mailbox forwarder relays your mail, what DKIM still covers, and what ARC does and does not prove.</description>
+</item>
+<item>
+<title>A subdomain does not inherit your intentions, only your policy</title>
+<link>https://aggressive.ai/journal/dmarc-on-a-subdomain</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/dmarc-on-a-subdomain</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How DMARC applies to subdomains, what the sp tag changes, and why a newsletter host or a product hostname needs an explicit decision.</description>
+</item>
+<item>
+<title>Retire a DKIM selector only after the mail has left the queue</title>
+<link>https://aggressive.ai/journal/selectors-you-can-retire</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/selectors-you-can-retire</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to rotate and remove DKIM selectors safely, why a test selector is still a live key, and what a passive DNS check cannot know.</description>
+</item>
+<item>
+<title>A DMARC aggregate report is a feed, not a trophy</title>
+<link>https://aggressive.ai/journal/what-a-rua-file-is-for</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/what-a-rua-file-is-for</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What DMARC rua aggregate reports contain, why an unread mailbox is not enforcement, and how to talk about them without inventing volumes.</description>
+</item>
+<item>
+<title>Certificate lifetimes are getting shorter. Your habit has to match.</title>
+<link>https://aggressive.ai/journal/shorter-lives-for-certificates</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/shorter-lives-for-certificates</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to treat shrinking TLS certificate lifetimes: automate renewal, alert on the live expiry, and do not cite a deadline you have not checked against current CA policy.</description>
+</item>
+<item>
+<title>Every name on the certificate is a name you meant to bind</title>
+<link>https://aggressive.ai/journal/every-name-on-the-certificate</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/every-name-on-the-certificate</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why TLS subject alternative names are an estate inventory, how they differ from names that merely resolve, and what to do with a SAN you do not recognise.</description>
+</item>
+<item>
+<title>A wildcard certificate is a policy decision</title>
+<link>https://aggressive.ai/journal/a-wildcard-certificate-is-a-policy</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/a-wildcard-certificate-is-a-policy</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What a wildcard TLS certificate covers and does not cover, how it differs from a wildcard DNS record, and when to prefer explicit names.</description>
+</item>
+<item>
+<title>The mail host has a name, and the certificate should agree</title>
+<link>https://aggressive.ai/journal/the-name-on-the-mx</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/the-name-on-the-mx</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to check MX hostnames and, only once a connection is in scope, the TLS certificate those hosts present. A public pass must not pretend it saw the certificate.</description>
+</item>
+<item>
+<title>An old signature algorithm is not the same thing as a fingerprint</title>
+<link>https://aggressive.ai/journal/old-signatures-and-what-they-are-not</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/old-signatures-and-what-they-are-not</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to report TLS signature algorithms without confusing them with certificate fingerprints, and when an old algorithm is a real finding.</description>
+</item>
+<item>
+<title>The __Host- and __Secure- prefixes are rules, not decoration</title>
+<link>https://aggressive.ai/journal/cookie-prefixes</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/cookie-prefixes</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What the __Host- and __Secure- cookie prefixes require, which session cookies should use them, and how to report a prefix the browser will reject.</description>
+</item>
+<item>
+<title>Domain on a cookie is a list of hosts you just included</title>
+<link>https://aggressive.ai/journal/how-far-a-cookie-domain-reaches</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/how-far-a-cookie-domain-reaches</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How the cookie Domain attribute widens scope to subdomains, why host-only cookies are the safer default, and what a report should quote.</description>
+</item>
+<item>
+<title>Content-Security-Policy-Report-Only does not block anything</title>
+<link>https://aggressive.ai/journal/report-only-is-a-measurement</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/report-only-is-a-measurement</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why Content-Security-Policy-Report-Only is a measurement tool, not a control, and how to tell whether the reports are even being collected.</description>
+</item>
+<item>
+<title>When framing headers disagree, the browser picks one</title>
+<link>https://aggressive.ai/journal/which-framing-header-wins</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/which-framing-header-wins</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How X-Frame-Options and CSP frame-ancestors interact, why ALLOW-FROM is obsolete, and which value to quote when both headers are present.</description>
+</item>
+<item>
+<title>The error page is a second site wearing the same name</title>
+<link>https://aggressive.ai/journal/headers-the-error-page-forgot</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/headers-the-error-page-forgot</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why 404s, CDN errors and timeout pages drop CSP and framing headers, and how to compare one missing path with the homepage without crawling the estate.</description>
+</item>
+<item>
+<title>A soft 404 is a page that lies about being absent</title>
+<link>https://aggressive.ai/journal/a-soft-404</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/a-soft-404</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What a soft 404 is, why a 200 for a missing URL confuses indexes and coverage, and how to report it without calling it an intrusion.</description>
+</item>
+<item>
+<title>The generator tag is a version banner in the HTML</title>
+<link>https://aggressive.ai/journal/the-generator-meta-tag</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/the-generator-meta-tag</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to treat CMS generator tags, HTML comments and footer versions as leads rather than confirmed vulnerabilities.</description>
+</item>
+<item>
+<title>The jobs page names the stack on purpose</title>
+<link>https://aggressive.ai/journal/names-in-the-jobs-page</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/names-in-the-jobs-page</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How a jobs page discloses stack details, what belongs in a surface report, and what personal data must stay out of it.</description>
+</item>
+<item>
+<title>Staging names leak because certificates are public</title>
+<link>https://aggressive.ai/journal/hosts-you-did-not-mean-to-certify</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/hosts-you-did-not-mean-to-certify</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What to do with staging and internal-looking names in certificate transparency, and why a public scan must not turn that list into a crawl.</description>
+</item>
+<item>
+<title>The well-known directory is a map of features, not a trophy case</title>
+<link>https://aggressive.ai/journal/urls-under-well-known</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/urls-under-well-known</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Which /.well-known URLs are worth a single GET, what their absence means, and which host each file actually belongs on.</description>
+</item>
+<item>
+<title>The sitemap and the robots line should not argue</title>
+<link>https://aggressive.ai/journal/the-sitemap-and-noindex</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/the-sitemap-and-noindex</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why sitemap entries and noindex or robots rules should agree, and how to report the contradiction without crawling the whole site.</description>
+</item>
+<item>
+<title>A canonical link can point the estate at someone else</title>
+<link>https://aggressive.ai/journal/a-canonical-that-leaves-the-host</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/a-canonical-that-leaves-the-host</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to read a rel=canonical that points off-host, when it is a migration, and why a single-host scan must not chase it.</description>
+</item>
+<item>
+<title>A parked lookalike that can receive mail is the one to call</title>
+<link>https://aggressive.ai/journal/parked-and-still-receiving</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/parked-and-still-receiving</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to triage lookalike and parked domains by whether they can receive mail, without sending probe messages or overstating a registration.</description>
+</item>
+<item>
+<title>Show the punycode, not only the pretty label</title>
+<link>https://aggressive.ai/journal/punycode-is-the-name</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/punycode-is-the-name</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to report internationalised domain names: Unicode and punycode together, mixed-script confusables versus legitimate names, and what not to flag.</description>
+</item>
+<item>
+<title>Defensive registrations do not fence the brand</title>
+<link>https://aggressive.ai/journal/what-defensive-registration-cannot-do</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/what-defensive-registration-cannot-do</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>The limits of defensive domain registration: what a purchased lookalike prevents, what it costs to keep, and what still has to be monitored.</description>
+</item>
+<item>
+<title>Cousin domains are words, not lookalike characters</title>
+<link>https://aggressive.ai/journal/cousin-domains</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/cousin-domains</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How cousin and combo domains differ from homoglyphs, how to triage brand-login style names, and why the generator belongs in the coverage statement.</description>
+</item>
+<item>
+<title>A registrar lock and a registry lock are not the same object</title>
+<link>https://aggressive.ai/journal/two-kinds-of-lock</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/two-kinds-of-lock</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>The difference between a registrar transfer lock and a registry lock, what RDAP status codes actually show, and how not to overstate their absence.</description>
+</item>
+<item>
+<title>Retiring a domain is a sequence, not a deletion</title>
+<link>https://aggressive.ai/journal/how-to-retire-a-domain</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/how-to-retire-a-domain</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>A defensive sequence for retiring a domain: keep DNS, publish a null MX, remove dangling records, watch certificates, and plan the expiry window.</description>
+</item>
+<item>
+<title>WHOIS privacy hides a phone number. It does not sign the zone.</title>
+<link>https://aggressive.ai/journal/privacy-redaction-is-not-dnssec</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/privacy-redaction-is-not-dnssec</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why registrant privacy and DNSSEC are unrelated, what RDAP still shows when contacts are redacted, and how not to score privacy as a control.</description>
+</item>
+<item>
+<title>A tag manager is a supply chain with a login</title>
+<link>https://aggressive.ai/journal/the-tag-manager-problem</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/the-tag-manager-problem</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why Google Tag Manager and similar containers are a supply-chain boundary, what a scan should record, and why SRI does not solve them.</description>
+</item>
+<item>
+<title>A script on a hostname you do not own is a standing delegation</title>
+<link>https://aggressive.ai/journal/a-script-hostname-you-do-not-own</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/a-script-hostname-you-do-not-own</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to treat third-party script hosts that are not a major CDN: personal domains, old buckets and paste sites, and what to do instead of trusting them.</description>
+</item>
+<item>
+<title>A storage URL in the HTML is a name, not an invitation to rummage</title>
+<link>https://aggressive.ai/journal/a-bucket-url-in-the-html</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/a-bucket-url-in-the-html</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to report cloud storage URLs found in public HTML without brute-forcing bucket names or attempting writes.</description>
+</item>
+<item>
+<title>A published API description is inventory, not an exploit map</title>
+<link>https://aggressive.ai/journal/an-openapi-document-on-the-marketing-host</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/an-openapi-document-on-the-marketing-host</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What to do when a public site exposes OpenAPI or Swagger: record it, redact live secrets, and do not probe the operations.</description>
+</item>
+<item>
+<title>A form that posts to another origin is a decision</title>
+<link>https://aggressive.ai/journal/a-form-that-posts-away</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/a-form-that-posts-away</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to read form action and method on a public page, why an omitted method is not an explicit GET, and why the scan must not submit the form.</description>
+</item>
+<item>
+<title>Two copies of a header are not a stronger header</title>
+<link>https://aggressive.ai/journal/duplicate-response-headers</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/duplicate-response-headers</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to report duplicate HTTP and DNS policy records — SPF, DMARC, HSTS, CSP — without assuming the stricter one wins.</description>
+</item>
+<item>
+<title>A version string is a clue you quote, not a hole you declare</title>
+<link>https://aggressive.ai/journal/a-version-string-is-a-clue</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/a-version-string-is-a-clue</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to record Server and X-Powered-By banners as clues without turning a version string into a confirmed vulnerability.</description>
+</item>
+<item>
+<title>A directory listing is published, so treat it as published</title>
+<link>https://aggressive.ai/journal/a-directory-listing</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/a-directory-listing</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What to do when a linked URL returns a web server directory listing: record it, do not crawl it, and turn the listing off.</description>
+</item>
+<item>
+<title>An ACME challenge left behind is untidy, not a skeleton key</title>
+<link>https://aggressive.ai/journal/an-acme-path-left-behind</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/an-acme-path-left-behind</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to report leftover ACME HTTP-01 files and directory listings without treating the token as a credential or completing a challenge.</description>
+</item>
+<item>
+<title>A lame delegation is a nameserver that does not know the zone</title>
+<link>https://aggressive.ai/journal/lame-delegation</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/lame-delegation</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What a lame or failing nameserver looks like from the outside, why one success does not clear the set, and how to report which server failed.</description>
+</item>
+<item>
+<title>Glue is a hint at the parent, and it can go stale</title>
+<link>https://aggressive.ai/journal/glue-that-is-stale</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/glue-that-is-stale</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What in-bailiwick glue is, when stale glue sends resolvers to an old address, and why a public recursive lookup must not pretend it saw parent glue.</description>
+</item>
+<item>
+<title>DNSSEC bogus is an outage. Unsigned is a gap. Do not mix them.</title>
+<link>https://aggressive.ai/journal/dnssec-bogus-is-not-unsigned</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/dnssec-bogus-is-not-unsigned</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>The operational difference between an unsigned zone and a DNSSEC validation failure, and why turning DNSSEC off is not the first recommendation.</description>
+</item>
+<item>
+<title>Severity is a decision about this estate, not a colour from a database</title>
+<link>https://aggressive.ai/journal/severity-is-a-decision</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/severity-is-a-decision</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to assign severity on a surface report without pretending CVSS measured the page, the form, or the mail policy.</description>
+</item>
+<item>
+<title>Evidence is what a second person can replay</title>
+<link>https://aggressive.ai/journal/replay-the-evidence</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/replay-the-evidence</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What a surface-scan finding must store so someone else can replay it: query, time, raw answer, and scope. Screenshots are not evidence.</description>
+</item>
+<item>
+<title>The public pass stops before it becomes an intrusion</title>
+<link>https://aggressive.ai/journal/the-public-pass-stops-here</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/the-public-pass-stops-here</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>The boundary of a passive public scan: GET and public data only, no payloads, no full port sweeps, and a fuller catalogue only after ownership is proved.</description>
+</item>
+<item>
+<title>Write the ticket so it can be closed</title>
+<link>https://aggressive.ai/journal/write-the-ticket</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/write-the-ticket</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to turn a surface finding into a ticket: one evidence line, a named owner, the change, and how you will know it worked.</description>
+</item>
+<item>
+<title>Redact the report before you forward it</title>
+<link>https://aggressive.ai/journal/redact-the-report</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/redact-the-report</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What to strip from a surface report before it goes to a vendor, a client, or a chat: cookies, tokens, personal data, and raw captures you do not need.</description>
+</item>
+<item>
+<title>One hour for ten names</title>
+<link>https://aggressive.ai/journal/one-hour-for-ten-names</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/one-hour-for-ten-names</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>A one-hour order of work for a small public estate: mail policy, dangling names, forms, certificates, then headers. Built for an operator, not a slide.</description>
+</item>
+<item>
+<title>Alt-Svc is a hint, not proof of HTTP/3</title>
+<link>https://aggressive.ai/journal/alt-svc-is-a-hint</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/alt-svc-is-a-hint</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to read the Alt-Svc header without claiming HTTP/3 or another origin works, and when the advertised host belongs on the inventory.</description>
+</item>
+<item>
+<title>Clear-Site-Data belongs on the logout, not on the homepage</title>
+<link>https://aggressive.ai/journal/clear-site-data</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/clear-site-data</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>When the Clear-Site-Data header is worth setting, why it must not ride on every response, and why a marketing site need not send it.</description>
+</item>
+<item>
+<title>A reporting endpoint is a data flow</title>
+<link>https://aggressive.ai/journal/the-reporting-endpoint</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/the-reporting-endpoint</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How Reporting-Endpoints and report-to relate to CSP reports, why the collector is a data flow, and why a scan must not post a fake report.</description>
+</item>
+<item>
+<title>Nameservers at a parking host mean the name is not where you think</title>
+<link>https://aggressive.ai/journal/nameservers-at-a-parking-host</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/nameservers-at-a-parking-host</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to read a delegation to domain parking nameservers, and why shared parking infrastructure is not proof of ownership.</description>
+</item>
+<item>
+<title>Who can change this header is the first line of the fix</title>
+<link>https://aggressive.ai/journal/who-can-change-this-header</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/who-can-change-this-header</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why every header finding needs an owner — edge, origin, or unknown — and how a banner or a CDN header is only a clue to that owner.</description>
+</item>
+<item>
+<title>Cancel the product and the CNAME on the same day</title>
+<link>https://aggressive.ai/journal/the-cname-you-left-after-cancelling</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/the-cname-you-left-after-cancelling</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why a leftover CNAME after a cancelled CDN, shop, or helpdesk is an ownership failure, and how to report it without trying to take the name over.</description>
+</item>
+<item>
+<title>The MTA-STS id is how senders notice you changed the policy</title>
+<link>https://aggressive.ai/journal/the-mta-sts-id</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/the-mta-sts-id</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why the MTA-STS TXT id must change when the policy file changes, and what a scan can compare without calling it a bypass.</description>
+</item>
+<item>
+<title>DMARC forensic reports are a privacy decision, not a checkbox</title>
+<link>https://aggressive.ai/journal/forensic-reports-and-privacy</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/forensic-reports-and-privacy</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why DMARC ruf forensic reports are optional and sensitive, and why a surface check must not treat a missing ruf tag as a failed control.</description>
+</item>
+<item>
+<title>DANE without a signed zone is a pin nobody can trust</title>
+<link>https://aggressive.ai/journal/dane-without-a-signed-zone</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/dane-without-a-signed-zone</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why DANE and TLSA depend on a validating DNSSEC chain, and why an unsigned zone should not be told it has mail pinning.</description>
+</item>
+<item>
+<title>Partitioned cookies are about embeds, not your first-party session</title>
+<link>https://aggressive.ai/journal/partitioned-cookies</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/partitioned-cookies</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What partitioned cookies actually change, when a third-party embed needs them, and why a first-party session should not be 'fixed' by adding Partitioned.</description>
+</item>
+<item>
+<title>A redirect parameter is a lead, not a proof</title>
+<link>https://aggressive.ai/journal/a-redirect-parameter-is-a-lead</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/a-redirect-parameter-is-a-lead</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to record a possible open redirect from public HTML without testing payloads or calling a parameter a confirmed vulnerability.</description>
+</item>
+<item>
+<title>A WAF header is not a policy in blocking mode</title>
+<link>https://aggressive.ai/journal/a-waf-header-is-not-a-policy</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/a-waf-header-is-not-a-policy</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why CDN and WAF response headers are ownership clues, not evidence that blocking rules are on, and how a report should phrase them.</description>
+</item>
+<item>
+<title>The team page is public. The report does not need a dossier.</title>
+<link>https://aggressive.ai/journal/names-on-the-team-page</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/names-on-the-team-page</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How a surface report should treat team and about pages: record linked domains, leave personal dossiers out, and do not invent email addresses.</description>
+</item>
+<item>
+<title>The organisation in the footer is a name to remember, not a repo to mirror</title>
+<link>https://aggressive.ai/journal/the-github-organisation-in-the-footer</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/the-github-organisation-in-the-footer</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What a footer link to a source host means for the estate, why cloning every repository is out of scope, and what to do if a public file obviously contains a secret.</description>
+</item>
+<item>
+<title>Forward the brief, not the raw capture</title>
+<link>https://aggressive.ai/journal/do-not-forward-the-raw-capture</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/do-not-forward-the-raw-capture</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why raw scan captures should stay inside the tool, how that protects clients, and what to send instead when someone asks for proof.</description>
+</item>
+<item>
+<title>HSTS is a commitment, not a header you paste</title>
+<link>https://aggressive.ai/journal/hsts-is-a-commitment</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/hsts-is-a-commitment</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How HSTS actually behaves: max-age, includeSubDomains, preload, and why a shorter lifetime than the one you already send is a regression, not a fix.</description>
+</item>
+<item>
+<title>The www name people still type</title>
+<link>https://aggressive.ai/journal/the-www-certificate</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/the-www-certificate</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why a www hostname with an apex-only certificate is a medium finding, how subject alternative names work, and what to confirm before you call it inferred.</description>
+</item>
+<item>
+<title>CAA is how you choose who may issue</title>
+<link>https://aggressive.ai/journal/caa-lets-you-choose-the-issuer</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/caa-lets-you-choose-the-issuer</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What a CAA record restricts, why the issuer should match the certificate you already use, and how to avoid locking yourself out of renewal.</description>
+</item>
+<item>
+<title>security.txt only works if a person reads it</title>
+<link>https://aggressive.ai/journal/security-txt-that-reaches-a-human</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/security-txt-that-reaches-a-human</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to publish security.txt: the path, the Contact field, expiry, and why a missing file is informational rather than a critical finding.</description>
+</item>
+<item>
+<title>Cookie flags are a contract with the browser</title>
+<link>https://aggressive.ai/journal/cookie-flags-that-matter</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/cookie-flags-that-matter</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to read Set-Cookie on a public response: Secure, HttpOnly, SameSite, and why a session cookie missing any one of them is a different finding from a harmless preference cookie.</description>
+</item>
+<item>
+<title>CORS is a browser rule, not an API lock</title>
+<link>https://aggressive.ai/journal/cors-is-not-your-access-control</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/cors-is-not-your-access-control</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to test CORS without attacking: what a reflected Origin means, why credentials plus a wildcard fails, and how to tell a public asset from a private API.</description>
+</item>
+<item>
+<title>A dangling name is an invitation you signed</title>
+<link>https://aggressive.ai/journal/dangling-names</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/dangling-names</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How dangling CNAMEs, NS delegations and SPF includes become takeover risk, what a fingerprint proves, and why a scan must not claim the name.</description>
+</item>
+<item>
+<title>Certificate transparency is an inventory with holes</title>
+<link>https://aggressive.ai/journal/certificate-transparency-inventory</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/certificate-transparency-inventory</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to use certificate transparency for name discovery, why one log query is not the whole set, and how to talk about names you did not see.</description>
+</item>
+<item>
+<title>A secret in the JavaScript is already public</title>
+<link>https://aggressive.ai/journal/secrets-in-the-bundle</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/secrets-in-the-bundle</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How passive review of first-party JavaScript finds leaked tokens, which prefixes matter, and how to report them without copying a live secret into the PDF.</description>
+</item>
+<item>
+<title>A source map is the unminified program</title>
+<link>https://aggressive.ai/journal/source-maps-left-in-production</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/source-maps-left-in-production</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What a production sourceMappingURL exposes, when it matters, and how a passive fetch of the map should be reported.</description>
+</item>
+<item>
+<title>robots.txt is a hint, and the sitemap is a map you drew</title>
+<link>https://aggressive.ai/journal/robots-and-sitemaps</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/robots-and-sitemaps</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to read robots.txt and sitemaps on a passive scan: disallowed paths, sitemap 404s, and why coverage must say how many URLs were listed versus fetched.</description>
+</item>
+<item>
+<title>The first hop is still HTTP until you refuse it</title>
+<link>https://aggressive.ai/journal/the-https-redirect</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/the-https-redirect</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to check the HTTP to HTTPS redirect: 301 versus 308, mixed destinations, and why a redirect to a different host can drop the name you meant to protect.</description>
+</item>
+<item>
+<title>Permissions-Policy is a kill switch for browser features</title>
+<link>https://aggressive.ai/journal/permissions-policy</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/permissions-policy</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What Permissions-Policy restricts, which defaults are safe on a marketing site, and why payment=() does not belong in a template copied onto a checkout.</description>
+</item>
+<item>
+<title>COOP, COEP and CORP are isolation, not a vibe</title>
+<link>https://aggressive.ai/journal/isolation-headers</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/isolation-headers</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>A practical reading of COOP, COEP and CORP: what same-origin-allow-popups is for, and why a static site should not copy a cross-origin isolation recipe it does not need.</description>
+</item>
+<item>
+<title>The referrer is a URL you leak on the way out</title>
+<link>https://aggressive.ai/journal/referrer-policy</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/referrer-policy</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Which Referrer-Policy values are safe defaults, what strict-origin-when-cross-origin already does, and when a reset token in a query string is the real finding.</description>
+</item>
+<item>
+<title>BIMI is a logo that rides on enforcement</title>
+<link>https://aggressive.ai/journal/bimi-after-enforcement</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/bimi-after-enforcement</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why BIMI cannot precede DMARC enforcement, what the DNS record points at, and how a scan should report an absent logo policy.</description>
+</item>
+<item>
+<title>TLS-RPT tells you mail TLS failed. DANE can pin it.</title>
+<link>https://aggressive.ai/journal/tls-rpt-and-dane</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/tls-rpt-and-dane</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>What SMTP TLS reporting and DANE do for inbound mail, why they depend on a stable MX set, and how a passive scan should label them when absent.</description>
+</item>
+<item>
+<title>The wildcard and the IPv6 address nobody maintains</title>
+<link>https://aggressive.ai/journal/wildcards-and-ipv6</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/wildcards-and-ipv6</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to detect wildcard DNS and split IPv6 answers, and why an unmaintained AAAA record is a second origin.</description>
+</item>
+<item>
+<title>Domains lapse on a Friday</title>
+<link>https://aggressive.ai/journal/expiry-and-the-transfer-lock</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/expiry-and-the-transfer-lock</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to read RDAP expiry and status flags, why clientTransferProhibited is a positive, and when a close expiry should be a low finding rather than a footnote.</description>
+</item>
+<item>
+<title>The origin address is not a secret just because a CDN sits in front</title>
+<link>https://aggressive.ai/journal/origin-already-public</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/origin-already-public</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Why origin IP exposure matters, which public sources reveal it, and what a scan should claim without turning into a hunt for bypasses.</description>
+</item>
+<item>
+<title>A form on a framable page is one problem</title>
+<link>https://aggressive.ai/journal/framable-forms</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/framable-forms</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How clickjacking risk concentrates on pages that collect input, why a missing form method is not a GET, and how to write the chain so the count stays honest.</description>
+</item>
+<item>
+<title>Mixed content is a page that undoes its own HTTPS</title>
+<link>https://aggressive.ai/journal/mixed-content</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/mixed-content</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to spot mixed content in HTML without executing an attack: active versus passive, upgrades browsers apply, and what still needs a source change.</description>
+</item>
+<item>
+<title>A CVE next to a version is a lead, not a confirmed hole</title>
+<link>https://aggressive.ai/journal/cve-leads-are-not-findings</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/cve-leads-are-not-findings</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to treat version matches and enrichment feeds: confirmed, likely, and lead, and why an unscored CVE list is not a severity.</description>
+</item>
+<item>
+<title>A cadence an MSP can run on a Monday</title>
+<link>https://aggressive.ai/journal/msp-scan-cadence</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/msp-scan-cadence</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How a managed service provider should schedule public scans and authorised full scans without turning the tool into noise or into an exploit framework.</description>
+</item>
+<item>
+<title>The one-page brief for someone who will not read the scan</title>
+<link>https://aggressive.ai/journal/the-one-page-brief</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/the-one-page-brief</guid>
+<pubDate>01 Dec 2026 00:00:00 +0000</pubDate>
+<description>How to turn a surface audit into a one-page decision brief: counts that do not double-charge a chain, actions with rollback, and an honest limit.</description>
+</item>
+<item>
+<title>What attackers see before they log in</title>
+<link>https://aggressive.ai/journal/public-attack-surface</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/public-attack-surface</guid>
+<pubDate>28 Nov 2026 00:00:00 +0000</pubDate>
+<description>How attackers map a host before any login: DNS, certificates, headers, mail records and the pages you already published. A field guide to the public attack surface.</description>
+</item>
+<item>
+<title>SPF, DKIM and DMARC without dropping real mail</title>
+<link>https://aggressive.ai/journal/mail-authentication</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/mail-authentication</guid>
+<pubDate>26 Nov 2026 00:00:00 +0000</pubDate>
+<description>A practitioner's path from a missing DMARC record to enforcement: SPF lookup limits, alignment, forwarding, DKIM, MTA-STS and the rollback if legitimate mail starts to fail.</description>
+</item>
+<item>
+<title>A content security policy that does not break the site</title>
+<link>https://aggressive.ai/journal/content-security-policy</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/content-security-policy</guid>
+<pubDate>24 Nov 2026 00:00:00 +0000</pubDate>
+<description>How to write a content security policy from the hosts a page actually uses, why report-only comes first, and how frame-ancestors closes clickjacking without a contradictory header set.</description>
+</item>
+<item>
+<title>Lookalike domains, homoglyphs and who can receive the mail</title>
+<link>https://aggressive.ai/journal/lookalike-domains</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/lookalike-domains</guid>
+<pubDate>22 Nov 2026 00:00:00 +0000</pubDate>
+<description>How to generate, triage and watch lookalike domains: typos, homoglyphs, parked names, defensive registrations, and the lookalike that can receive mail.</description>
+</item>
+<item>
+<title>DNSSEC in practice: DS, DNSKEY, RRSIG and NSEC3</title>
+<link>https://aggressive.ai/journal/dnssec-in-practice</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/dnssec-in-practice</guid>
+<pubDate>20 Nov 2026 00:00:00 +0000</pubDate>
+<description>What DS, DNSKEY, RRSIG and NSEC3 actually do, how rollover works, and why a missing DS record should be reported as partial rather than clean.</description>
+</item>
+<item>
+<title>A surface audit is not a penetration test</title>
+<link>https://aggressive.ai/journal/passive-is-not-a-pentest</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/passive-is-not-a-pentest</guid>
+<pubDate>18 Nov 2026 00:00:00 +0000</pubDate>
+<description>Where a passive surface audit stops, what an authorised active scan may add, and why exploit payloads and full port sweeps are a different engagement.</description>
+</item>
+<item>
+<title>When three missing headers are one chain</title>
+<link>https://aggressive.ai/journal/header-chains</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/header-chains</guid>
+<pubDate>16 Nov 2026 00:00:00 +0000</pubDate>
+<description>How related header findings collapse into a single chain, how to order the fix list, and which header advice quietly breaks a static site.</description>
+</item>
+<item>
+<title>The script on your origin that someone else can change</title>
+<link>https://aggressive.ai/journal/third-party-scripts</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/third-party-scripts</guid>
+<pubDate>14 Nov 2026 00:00:00 +0000</pubDate>
+<description>How to inventory third-party scripts, what subresource integrity can and cannot pin, and how to track hash drift without calling every change an incident.</description>
+</item>
+<item>
+<title>How to read a scan that says partial</title>
+<link>https://aggressive.ai/journal/reading-a-partial-scan</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/reading-a-partial-scan</guid>
+<pubDate>12 Nov 2026 00:00:00 +0000</pubDate>
+<description>A field guide to scan states: clean, finding, partial and not collected, plus how confidence, persistence and diffs should be read by the person who has to act.</description>
+</item>
+<item>
+<title>Shared nameservers are not proof you own the name</title>
+<link>https://aggressive.ai/journal/ownership-and-estate</link>
+<guid isPermaLink="true">https://aggressive.ai/journal/ownership-and-estate</guid>
+<pubDate>10 Nov 2026 00:00:00 +0000</pubDate>
+<description>How to score ownership evidence across a domain estate: reciprocal links, weak nameserver matches, RDAP, transfer locks, expiry, and dangling records.</description>
+</item>
+</channel></rss>
